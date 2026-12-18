@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Cloud21 Vape Shop</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <section id="loginView" class="login hidden">
+    <form id="loginForm" class="card">
+      <h1>Cloud21 Vape Shop</h1>
+      <p class="muted">Inventory and Sales Management</p>
+      <label>Username
+        <input name="username" autocomplete="username" required autofocus>
+      </label>
+      <label>Password
+        <input name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <button class="btn btn-primary" type="submit">Log in</button>
+    </form>
+  </section>
+
+  <div id="appView" class="app hidden">
+    <header class="topbar">
+      <strong>Cloud21</strong>
+      <span id="who"></span>
+      <button id="logout" class="btn btn-sm" type="button">Log out</button>
+    </header>
+    <nav id="nav" class="nav"></nav>
+    <main id="view" class="content"></main>
+  </div>
+
+  <dialog id="dialog"></dialog>
+
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/views/dashboard.js" defer></script>
+  <script src="assets/js/views/sales.js" defer></script>
+  <script src="assets/js/views/inventory.js" defer></script>
+  <script src="assets/js/views/purchases.js" defer></script>
+  <script src="assets/js/views/reports.js" defer></script>
+  <script src="assets/js/views/suppliers.js" defer></script>
+  <script src="assets/js/views/users.js" defer></script>
+</body>
+</html>
